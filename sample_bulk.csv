@@ -1,0 +1,6 @@
+type,data,filename
+text,Hello World,hello_world
+url,https://www.anthropic.com,anthropic_site
+phone,9876543210,call_me
+email,test@example.com,email_me
+wifi,MyHomeWiFi|mypassword123|WPA,home_wifi
